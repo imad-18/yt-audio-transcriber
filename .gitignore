@@ -7,3 +7,5 @@ __pycache__/
 temp_audio.wav
 *.wav
 *.mp3
+
+screenshots/
