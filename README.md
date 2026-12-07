@@ -17,7 +17,7 @@ A local, open-source web application that ingests YouTube URLs, extracts audio s
 - **Transcript Export**: Download generated transcripts instantly as `.txt` files.
 - **Zero Cost**: Built entirely using open-source packages and local execution.
 
----
+
 
 ## 🏗️ Architecture & Pipeline Flow
 
@@ -34,7 +34,7 @@ A local, open-source web application that ingests YouTube URLs, extracts audio s
 [ Streamlit UI ]         ──► (Displays transcript & offers .txt download)
 ```
 
----
+
 
 ## 🛠️ Project Structure
 
@@ -46,7 +46,33 @@ Audio-to-Text-Transcriber/
 └── README.md           # Project documentation
 
 ```
----
+
+
+## ⛶ ScreenShots
+
+<div align="center">
+
+|  | Processing |
+|--------|---------|
+| <img width="1339" height="587" alt="Capture d’écran (754)" src="https://github.com/user-attachments/assets/ead01ea7-f705-4d3e-bdbd-b3816457d5fe" /> | <img width="1309" height="620" alt="Capture d’écran (757)" src="https://github.com/user-attachments/assets/c1037793-348e-492f-8f36-16c617a13a10" /> |
+
+</div>
+
+<div align="center">
+
+| Audio Transcription | Transcript Download |
+|--------|---------|
+| <img width="1300" height="893" alt="Capture d’écran (758)" src="https://github.com/user-attachments/assets/9f9af3a0-c331-4f52-a3d4-a3befe784067" /> | <img width="1457" height="829" alt="Capture d’écran (761)-redacted" src="https://github.com/user-attachments/assets/6ea14517-80ea-4daa-841a-b5875a114931" /> |
+
+</div>
+
+<div align="center">
+
+| French Audio Transcription | Arabic Audio Transcription |
+|--------|---------|
+| <img width="1209" height="862" alt="Capture d’écran (763)" src="https://github.com/user-attachments/assets/d1b40ffc-588e-4a27-a819-7f0e40068875" /> | <img width="1110" height="843" alt="Capture d’écran (764)" src="https://github.com/user-attachments/assets/233c2523-0840-4cd2-acc4-cdc2ffca736e" /> |
+
+</div>
 
 ## 🚀 Getting Started
 
